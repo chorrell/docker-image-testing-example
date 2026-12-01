@@ -1,6 +1,6 @@
 ---
-# Auto-merges Dependabot's monthly "tooling" PR (Actions and pre-commit hooks)
-# once required checks pass, when every update is minor or patch.
+# Auto-merges Dependabot's "tooling" (Actions and pre-commit hooks) and
+# "monthly-batch" PRs once required checks pass, when every update is minor or patch.
 name: dependabot-automerge
 
 on:
@@ -15,3 +15,5 @@ jobs:
       contents: write  # merge the PR
       pull-requests: write  # enable auto-merge
     uses: chorrell/workflows/.github/workflows/dependabot-automerge.yml@v1
+    with:
+      dependency-group: tooling,monthly-batch
