@@ -3,13 +3,12 @@ GEM
   specs:
     base64 (0.3.0)
     diff-lcs (1.6.2)
-    docker-api (2.4.0)
+    docker-api (2.5.0)
+      base64
       excon (>= 0.64.0)
-      multi_json
-    excon (1.5.0)
-      logger
+    excon (1.12.0)
     logger (1.7.0)
-    multi_json (1.15.0)
+    multi_json (1.21.2)
     net-scp (4.1.0)
       net-ssh (>= 2.6.5, < 8.0.0)
     net-ssh (7.3.2)
@@ -48,7 +47,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  docker-api (~> 2.4)
+  docker-api (~> 2.5)
   logger
   rake (~> 13.4)
   rspec (~> 3.13)
