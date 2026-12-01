@@ -11,7 +11,7 @@ repos:
         args: ["--failure-threshold", "error"]
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.0
+    rev: v0.24.2
     hooks:
       - id: markdownlint-cli2-docker
 
@@ -26,13 +26,13 @@ repos:
       - id: mixed-line-ending
 
   - repo: https://github.com/rubocop/rubocop
-    rev: v1.92.1
+    rev: v1.92.3
     hooks:
       - id: rubocop
         language_version: 3.4.7
         args: ['--autocorrect', '--force-exclusion']
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       - id: zizmor
