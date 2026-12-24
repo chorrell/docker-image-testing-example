@@ -12,7 +12,7 @@ describe tag.to_s do
     create_image(tag)
   end
 
-  test_node('24.13.0')
+  test_node('24.24.0')
 
   test_npm
 
