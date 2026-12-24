@@ -1,7 +1,6 @@
 AllCops:
   NewCops: enable
   SuggestExtensions: false
-  TargetRubyVersion: 3.4
 
 # Dockerfile_spec.rb filenames are intentional — they mirror the Dockerfile being tested
 Naming/FileName:

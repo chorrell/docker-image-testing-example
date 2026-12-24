@@ -11,7 +11,7 @@ resources.
 
 **Tech Stack:**
 
-- Ruby 3.4+ and Ruby 4.0+
+- Ruby 4.0
 - Serverspec 2.43+
 - Docker API gem 2.4+
 - RSpec 3.13+
@@ -27,7 +27,7 @@ resources.
 ```bash
 # Install rbenv (macOS) and the project Ruby version
 brew install rbenv ruby-build
-rbenv install   # reads .ruby-version (currently 3.4.9)
+rbenv install   # reads .ruby-version (currently 4.0.10)
 eval "$(rbenv init - zsh)"  # add to ~/.zshrc for persistence
 
 # Install gems (no sudo required)
@@ -183,14 +183,13 @@ describe file('/usr/local/bin/node')
 
 ## CI/CD Configuration
 
-### GitHub Actions Matrix
+### Ruby Version
 
-Tests run on:
+The project supports one Ruby version, which is the latest stable release. The `.ruby-version` file holds the
+version. rbenv, CI and RuboCop read this file.
 
-- Ruby 3.4 (current stable)
-- Ruby 4.0 (latest stable)
-
-Both versions must pass before merge.
+The `Serverspec` check must pass before a merge. The name has no version, because the `chorrell/github-settings`
+repository requires the check by name.
 
 ### Environment Variables
 
@@ -255,7 +254,7 @@ feat: Add Node.js 26 LTS support
 - Update Rakefile to include node26 task
 - Update README.md to list version 26
 
-Tests pass on Ruby 3.4 and 4.0.
+Tests pass on Ruby 4.0.
 ```
 
 ## Pull Request Guidelines
@@ -336,7 +335,7 @@ bundle exec rspec spec/24/Dockerfile_spec.rb --format documentation
 
 Potential areas for future work:
 
-- Add Ruby 4.1 to the CI matrix when it releases
+- Change `.ruby-version` to Ruby 4.1 after its stable release
 - Container image caching between test runs for faster CI
 - Performance benchmarking automation
 
