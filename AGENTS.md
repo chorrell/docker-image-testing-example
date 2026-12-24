@@ -19,8 +19,8 @@ resources.
 
 **Current Node.js versions tested:**
 
-- Node.js 22.24.0 (Maintenance LTS)
 - Node.js 24.24.0 (Maintenance LTS)
+- Node.js 26.15.1 (Active LTS)
 
 ## Setup Commands
 
@@ -49,8 +49,8 @@ docker info
 bundle exec rake
 
 # Run tests for a specific Node.js version
-bundle exec rspec spec/22/Dockerfile_spec.rb
 bundle exec rspec spec/24/Dockerfile_spec.rb
+bundle exec rspec spec/26/Dockerfile_spec.rb
 
 # Run with verbose output
 bundle exec rake --trace
@@ -63,7 +63,7 @@ bundle exec rake --trace
 1. Create new directory: `mkdir XX/` (where XX is the version)
 2. Copy Dockerfile from existing version and update `NODE_VERSION`
 3. Create test spec: `spec/XX/Dockerfile_spec.rb`
-4. Update Rakefile to include new task
+4. Add an image build step to `.github/workflows/ruby.yml`. The Rakefile finds the new spec directory automatically.
 5. Test locally: `bundle exec rake`
 6. Update README.md to mention new version
 
@@ -336,7 +336,6 @@ bundle exec rspec spec/24/Dockerfile_spec.rb --format documentation
 
 Potential areas for future work:
 
-- Add Node.js v26 when it enters LTS
 - Add Ruby 4.1 to the CI matrix when it releases
 - Container image caching between test runs for faster CI
 - Performance benchmarking automation

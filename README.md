@@ -47,7 +47,7 @@ bundle exec rake
 
 The above will run Serverspec and using the docker-api gem it will
 
-- Build a Docker image from the Docker file found in the top level directories (22 and 24)
+- Build a Docker image from the Docker file found in the top level directories (24 and 26)
 - Create a container of that image,
 - Run the tests found in `spec/` on the container
 - Delete the images and containers if the test was successful
