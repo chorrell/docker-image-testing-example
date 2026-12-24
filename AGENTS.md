@@ -56,26 +56,6 @@ bundle exec rspec spec/24/Dockerfile_spec.rb
 bundle exec rake --trace
 ```
 
-## Project Structure
-
-```text
-.
-├── 22/                          # Node.js 22 Dockerfile
-├── 24/                          # Node.js 24 Dockerfile
-├── spec/
-│   ├── 22/Dockerfile_spec.rb   # Tests for Node.js 22
-│   ├── 24/Dockerfile_spec.rb   # Tests for Node.js 24
-│   ├── spec_helper.rb          # Helper methods (create_image, delete_image)
-│   ├── node_tests.rb           # Shared Node.js version tests
-│   └── npm_tests.rb            # Shared npm tests
-├── Rakefile                     # Test runner with parallel execution
-├── Gemfile                      # Ruby dependencies
-├── .ruby-version                # rbenv Ruby version pin (3.4.9)
-├── .rubocop.yml                 # Rubocop configuration
-├── .pre-commit-config.yaml      # Pre-commit hook definitions
-└── .github/workflows/ruby.yml   # CI with Ruby 3.4 & 4.0 matrix
-```
-
 ## Development Workflow
 
 ### Adding a New Node.js Version
