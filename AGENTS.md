@@ -19,8 +19,8 @@ resources.
 
 **Current Node.js versions tested:**
 
-- Node.js 22.22.0 (Maintenance LTS)
-- Node.js 24.13.0 (Active LTS)
+- Node.js 22.24.0 (Maintenance LTS)
+- Node.js 24.24.0 (Maintenance LTS)
 
 ## Setup Commands
 
@@ -185,7 +185,7 @@ end
 
 ```ruby
 # Use shared test methods
-test_node('24.13.0')  # Preferred
+test_node('24.24.0')  # Preferred
 test_npm              # Preferred
 
 # Resource types commonly used
